@@ -1,5 +1,7 @@
 # Concept Engine
 
+[RC31](rc31/README.md) adds trainable nonlinear concept readouts, recurrent propagation, and replayable neural concept cards.
+
 [RC30](rc30/README.md) jointly infers scene partitions and transformations. It scores 900/900 on the public 1D-ARC paper protocol.
 
 [RC29](rc29/README.md) propagates constraints across demonstrated objects and learns reusable relations that prioritize exact program search on held-out families.
