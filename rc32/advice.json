@@ -1,0 +1,12 @@
+{
+  "Q1": [[["parse","zero:mixed"],["take","largest"],["orient",2],["mirror",0]],[["parse","zero:mono"],["take","largest"],["orient",2],["mirror",0]]],
+  "Q2": [[["panels",1,0,"difference"],["orient",7],["tile",3]],[["panels",1,0,"xor"],["orient",7],["tile",3]]],
+  "Q3": [[["parse","zero:mixed"],["holes"],["orient",2],["mirror",1]],[["parse","zero:mono"],["holes"],["orient",2],["mirror",1]]],
+  "Q4": [[["parse","zero:mixed"],["outline"],["scale",3]],[["parse","zero:mono"],["outline"],["scale",3]]],
+  "Q5": [[["bridge",1],["orient",6],["tile",2]],[["bridge",0],["orient",6],["tile",2]]],
+  "Q6": [[["crop","zero"],["mirror",1],["orient",6]],[["crop","dominant"],["mirror",1],["orient",2]]],
+  "Q7": [],
+  "Q8": [],
+  "Q9": [],
+  "Q10": []
+}
