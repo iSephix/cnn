@@ -1,5 +1,7 @@
 # Concept Engine
 
+[RC30](rc30/README.md) jointly infers scene partitions and transformations. It scores 900/900 on the public 1D-ARC paper protocol.
+
 [RC29](rc29/README.md) propagates constraints across demonstrated objects and learns reusable relations that prioritize exact program search on held-out families.
 
 [RC28](rc28/README.md) infers exact translation classes and affine legends from partial grids. It also recovers hidden arithmetic from sparse equalities and tests how to choose informative observations.
