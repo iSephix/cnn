@@ -1,5 +1,7 @@
 # Concept Engine
 
+[RC33](rc33/README.md) uses spatial cues to compute what to paint and adds one verified solve on each public ARC-AGI evaluation split.
+
 [RC32](rc32/README.md) trains a recurrent program proposer, repairs typed sketches against demonstrations, and tests concept-card transfer on held-out families.
 
 [RC31](rc31/README.md) adds trainable nonlinear concept readouts, recurrent propagation, and replayable neural concept cards.
