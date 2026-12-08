@@ -1,5 +1,7 @@
 # Concept Engine
 
+[RC29](rc29/README.md) propagates constraints across demonstrated objects and learns reusable relations that prioritize exact program search on held-out families.
+
 [RC28](rc28/README.md) infers exact translation classes and affine legends from partial grids. It also recovers hidden arithmetic from sparse equalities and tests how to choose informative observations.
 
 [RC27](rc27/README.md) solves **265/400 (66.25%)** public ARC-AGI-1 development tasks, including **247 first attempts**, with relational actions and geometric constraints.

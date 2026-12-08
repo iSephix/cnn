@@ -1,0 +1,16 @@
+[
+  {
+    "stage": "shift",
+    "scale": 1,
+    "offset": 0,
+    "support": 59,
+    "observations": 60
+  },
+  {
+    "stage": "template",
+    "scale": 1,
+    "offset": 0,
+    "support": 60,
+    "observations": 60
+  }
+]
