@@ -1,5 +1,7 @@
 # Concept Engine
 
+[RC28](rc28/README.md) infers exact translation classes and affine legends from partial grids. It also recovers hidden arithmetic from sparse equalities and tests how to choose informative observations.
+
 [RC27](rc27/README.md) solves **265/400 (66.25%)** public ARC-AGI-1 development tasks, including **247 first attempts**, with relational actions and geometric constraints.
 
 [RC26](rc26/README.md) experiments with compositional program search, backward output constraints, and learned concept fragments. The acquisition holdout and public benchmark ablations are included.
